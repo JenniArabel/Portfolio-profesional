@@ -12,17 +12,19 @@
 
 ## Experience
 - **Full Stack Developer** — PM7 Group (Agosto 2026–presente)
-  Sitio corporativo y proyectos web con React 19, TypeScript y Tailwind CSS v4; backend Laravel (API) para el formulario de contacto; SEO técnico (JSON-LD); analítica con GTM, GA4 y Microsoft Clarity; campañas Google Ads; despliegues por SSH en cPanel.
+  Sitio corporativo con React 19, TypeScript y Tailwind CSS v4; software de pesaje; prospección B2B con agentes de Claude y datos de Apollo; backend Laravel (API); SEO técnico; analítica con GTM, GA4, Clarity y Google Ads; despliegues por SSH en cPanel.
+- **Full Stack Developer** — Moritt Hermanos, empresa del grupo PM7 (Agosto 2026–presente)
+  Sitio corporativo en producción con React 19, TypeScript, Tailwind CSS v4 y API Laravel para cotizaciones; pruebas con Vitest y Playwright.
 - **Frontend Developer** — Moby Digital (Junio 2025–Agosto 2026)
-  Microfrontends (React, Angular, Single-SPA), APIs REST, Scrum, Clean Code, SOLID.
+  Microfrontends (React, Angular, Single-SPA), APIs REST, mantenimiento de mobydigital.com, sitio de Payway para un cliente bancario (HTML, CSS, JavaScript, Drupal, Salesforce, GTM, GA4, SEO y GEO) y chatbot con n8n.
 - **Data Analyst** — Andesmar (Mayo 2025–Mayo 2026)
-  Análisis de datos, optimización de rutas, reportes y visualizaciones.
-- **Chatbot Developer** — Moby Digital (Febrero 2026)
-  Chatbots con n8n, automatización multicanal (email, WhatsApp, llamadas).
+  Análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez; frontend en turismoandesmar.com con HTML, CSS y DNN.
+- **Community Manager** — Comercial Meraki
+  Gestión de redes sociales de la marca.
 
 ## Projects
 - **PM7 Group** — https://pm7group.net (en producción). Sitio corporativo de automatización industrial: React 19, TypeScript, Tailwind CSS v4, Laravel (API de contacto con reCAPTCHA v3), SEO técnico y analítica.
-- **Moritt Hermanos** — https://moritthermanos.com (próximamente). Sitio corporativo de construcción y soluciones industriales: React 19, TypeScript, Tailwind CSS v4, Laravel, pruebas con Vitest y Playwright.
+- **Moritt Hermanos** — https://moritthermanos.com (en producción). Sitio corporativo de construcción y soluciones industriales: React 19, TypeScript, Tailwind CSS v4, Laravel, pruebas con Vitest y Playwright.
 - **MobyLearn** — https://learn.mobydigital.com (en producción, acceso con cuenta). Plataforma de aprendizaje interna de Moby Digital sobre Moodle; participé en la configuración, el diseño y la autenticación (OAuth 2) desde el inicio del desarrollo.
 
 ## Skills
