@@ -20,7 +20,7 @@ export function Education() {
               className="rounded-2xl border border-border bg-surface-card/40 p-6 sm:p-8"
             >
               <h3 className="text-xl font-semibold text-text-heading">{item.degree}</h3>
-              <p className="mt-2 text-fuchsia-300/90">{item.institution}</p>
+              <p className="mt-2 text-accent">{item.institution}</p>
               <p className="mt-4 text-sm text-text-subtle">{item.period}</p>
             </div>
           ))}

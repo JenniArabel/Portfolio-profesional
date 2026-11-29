@@ -10,8 +10,19 @@
   --color-text-heading: #ffffff;
   --color-text-body: #e4e4e7;
   --color-text-muted: #a1a1aa;
-  --color-text-subtle: #71717a;
+  --color-text-subtle: #8b8b95;
   --color-border: #27272a;
+
+  /* Accent text: readable on the active surface in both themes (WCAG AA). */
+  --color-accent: #e879f9;
+  --color-accent-strong: #f5d0fe;
+  --color-grad-from: #e879f9;
+  --color-grad-via: #f0abfc;
+  --color-grad-to: #c084fc;
+
+  /* Status colors */
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
 }
 
 html {
@@ -25,8 +36,17 @@ html.light {
   --color-text-heading: #18181b;
   --color-text-body: #3f3f46;
   --color-text-muted: #52525b;
-  --color-text-subtle: #a1a1aa;
+  --color-text-subtle: #666672;
   --color-border: #e4e4e7;
+
+  --color-accent: #a21caf;
+  --color-accent-strong: #86198f;
+  --color-grad-from: #a21caf;
+  --color-grad-via: #c026d3;
+  --color-grad-to: #7e22ce;
+
+  --color-ok: #047857;
+  --color-warn: #92400e;
 }
 
 body {
@@ -35,4 +55,8 @@ body {
 
 ::selection {
   @apply bg-fuchsia-500/40 text-white;
+}
+
+html.light ::selection {
+  @apply bg-fuchsia-300/60 text-text-heading;
 }

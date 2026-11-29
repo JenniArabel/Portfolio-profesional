@@ -26,9 +26,12 @@ export function Experience() {
                 <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
                   <div>
                     <h3 className="text-lg font-semibold text-text-heading">{job.role}</h3>
-                    <p className="text-fuchsia-300/90">{job.company}</p>
+                    <p className="text-accent">{job.company}</p>
                   </div>
-                  <p className="shrink-0 text-sm text-text-subtle">{job.period}</p>
+                  <div className="shrink-0 sm:text-right">
+                    <p className="text-sm text-text-subtle">{job.period}</p>
+                    {job.modality && <p className="mt-0.5 text-xs text-text-subtle">{job.modality}</p>}
+                  </div>
                 </div>
                 <ul className="mt-6 space-y-3 text-sm leading-relaxed text-text-muted">
                   {job.highlights.map((item) => (

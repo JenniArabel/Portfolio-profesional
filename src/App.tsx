@@ -1,14 +1,15 @@
 import { ThemeProvider } from './ThemeContext'
 import { useLanguage } from './i18n/LanguageContext'
 import { About } from './components/About'
+import { ConsentBanner } from './components/ConsentBanner'
 import { Contact } from './components/Contact'
 import { Education } from './components/Education'
 import { Experience } from './components/Experience'
 import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
-import { InteractiveBanner } from './components/InteractiveBanner'
 import { Navbar } from './components/Navbar'
 import { Seo } from './components/Seo'
+import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
 import { useScrollDepth } from './hooks/useScrollDepth'
 
@@ -28,15 +29,16 @@ function App() {
         </a>
         <Navbar />
         <main>
-          <InteractiveBanner />
           <Hero />
           <About />
           <Experience />
+          <Projects />
           <Skills />
           <Education />
           <Contact />
         </main>
         <Footer />
+        <ConsentBanner />
       </div>
     </ThemeProvider>
   )

@@ -19,7 +19,7 @@ export function Skills() {
               key={group.label}
               className="rounded-2xl border border-border bg-surface-card/30 p-6"
             >
-              <h3 className="text-sm font-semibold uppercase tracking-wider text-fuchsia-300/90">
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-accent">
                 {group.label}
               </h3>
               <ul className="mt-4 flex flex-wrap gap-2">
@@ -41,7 +41,7 @@ export function Skills() {
             <ul className="mt-4 flex flex-wrap gap-2">
               {data.softSkills.map((s) => (
                 <li key={s}>
-                  <span className="inline-flex rounded-full bg-fuchsia-500/10 px-4 py-2 text-xs font-medium text-fuchsia-200 ring-1 ring-inset ring-fuchsia-500/25">
+                  <span className="inline-flex rounded-full bg-fuchsia-500/10 px-4 py-2 text-xs font-medium text-accent-strong ring-1 ring-inset ring-fuchsia-500/25">
                     {s}
                   </span>
                 </li>

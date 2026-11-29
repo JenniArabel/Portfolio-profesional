@@ -21,10 +21,10 @@ export function Contact() {
             onClick={() => trackEvent('click_social', { network: 'email' })}
             className="group rounded-2xl border border-border bg-surface-card/40 p-6 transition hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-950/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
           >
-            <span className="text-xs font-semibold uppercase tracking-wider text-fuchsia-400/90">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent">
               {t('contact.email')}
             </span>
-            <p className="mt-2 break-all text-sm font-medium text-text-heading group-hover:text-fuchsia-200">
+            <p className="mt-2 break-all text-sm font-medium text-text-heading group-hover:text-accent-strong">
               {profile.email}
             </p>
           </a>
@@ -34,10 +34,10 @@ export function Contact() {
             onClick={() => trackEvent('click_social', { network: 'phone' })}
             className="group rounded-2xl border border-border bg-surface-card/40 p-6 transition hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-950/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
           >
-            <span className="text-xs font-semibold uppercase tracking-wider text-fuchsia-400/90">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent">
               {t('contact.phone')}
             </span>
-            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-fuchsia-200">
+            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-accent-strong">
               {profile.phone}
             </p>
           </a>
@@ -49,10 +49,10 @@ export function Contact() {
             onClick={() => trackEvent('click_social', { network: 'linkedin' })}
             className="group rounded-2xl border border-border bg-surface-card/40 p-6 transition hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-950/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
           >
-            <span className="text-xs font-semibold uppercase tracking-wider text-fuchsia-400/90">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent">
               {t('contact.linkedin')}
             </span>
-            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-fuchsia-200">
+            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-accent-strong">
               linkedin.com/in/jenniferarabel
             </p>
           </a>
@@ -64,10 +64,10 @@ export function Contact() {
             onClick={() => trackEvent('click_social', { network: 'github' })}
             className="group rounded-2xl border border-border bg-surface-card/40 p-6 transition hover:border-fuchsia-500/40 hover:shadow-lg hover:shadow-fuchsia-950/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
           >
-            <span className="text-xs font-semibold uppercase tracking-wider text-fuchsia-400/90">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent">
               {t('contact.github')}
             </span>
-            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-fuchsia-200">
+            <p className="mt-2 text-sm font-medium text-text-heading group-hover:text-accent-strong">
               github.com/JenniArabel
             </p>
           </a>

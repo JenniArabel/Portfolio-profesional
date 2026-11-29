@@ -15,6 +15,7 @@ const ui: UiStrings = {
   about: { title: 'Perfil profesional', focus: 'Enfoque y valores', quickSummary: 'Resumen rápido' },
   skills: { title: 'Skills técnicas', description: 'Descripción', softSkills: 'Soft skills' },
   experience: { title: 'Experiencia', description: 'Descripción' },
+  projects: { title: 'Proyectos', description: 'Descripción', production: 'En producción', soon: 'Próximamente', visit: 'Visitar sitio' },
   education: { title: 'Educación', description: 'Descripción', certifications: 'Certificaciones' },
   contact: {
     title: 'Contacto',
@@ -33,7 +34,7 @@ const ui: UiStrings = {
     education: 'Educación',
     certifications: 'Certificaciones',
   },
-  interactiveBanner: { title: 'Título', description: 'Descripción', button: 'Botón' },
+  consent: { label: 'Cookies', message: 'Mensaje', accept: 'Aceptar', reject: 'Rechazar' },
   seo: { websiteName: 'Nombre del sitio' },
 }
 

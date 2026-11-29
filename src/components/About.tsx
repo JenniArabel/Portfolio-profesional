@@ -10,7 +10,7 @@ export function About() {
           <h2 className="font-display text-2xl font-semibold tracking-tight text-text-heading sm:text-3xl">
             {t('about.title')}
           </h2>
-          <p className="mt-3 text-sm font-medium uppercase tracking-wider text-fuchsia-400/90">
+          <p className="mt-3 text-sm font-medium uppercase tracking-wider text-accent">
             {t('about.focus')}
           </p>
         </div>
@@ -21,7 +21,7 @@ export function About() {
             ))}
           </div>
           <aside className="rounded-2xl border border-border bg-linear-to-br from-surface-card/80 to-fuchsia-950/20 p-6 shadow-xl shadow-fuchsia-900/10">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-fuchsia-300">
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-accent">
               {t('about.quickSummary')}
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-text-body">
