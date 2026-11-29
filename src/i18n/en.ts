@@ -83,23 +83,24 @@ export const data: TranslationData = {
       company: 'PM7 Group',
       period: 'August 2026 – Present',
       highlights: [
-        'Corporate website (pm7group.net) and new web projects with React 19, TypeScript, Tailwind CSS v4 and Framer Motion, tested with Vitest and React Testing Library (over 93% coverage).',
-        'Contributing to the development of weighing software for the industry.',
+        'Corporate website (pm7group.net) and new web projects with React 19, TypeScript, Tailwind CSS v4 and Framer Motion, tested with Vitest and React Testing Library.',
+        'Development of Windows desktop weighing software with WPF and .NET 10.',
         'AI-powered B2B prospecting: working with a team of Claude agents that consumes the Apollo database to find corporate contacts and send them personalized emails.',
         'Laravel backend as a REST API for the contact form; deployments over SSH and cPanel (subdomains, DNS and email).',
         'Technical SEO (react-helmet-async, JSON-LD, sitemap, Search Console) and conversion tracking with GTM, GA4, Microsoft Clarity and Google Ads.',
       ],
       geoSummary:
-        'At PM7 Group I build the corporate website with React 19 and TypeScript, contribute to weighing software and to a B2B prospecting system with Claude agents and Apollo data, plus technical SEO, analytics and deployments.',
+        'At PM7 Group I build the corporate website with React 19 and TypeScript, build weighing software with WPF and .NET 10, and contribute to a B2B prospecting system with Claude agents and Apollo data, plus technical SEO, analytics and deployments.',
     },
     {
       role: 'Full Stack Developer',
-      company: 'Moritt Hermanos (PM7 group company)',
-      period: 'August 2026 – Present',
+      company: 'Moritt Hermanos',
+      period: 'October 2026',
+      modality: 'Freelance',
       highlights: [
         'Built the corporate website moritthermanos.com, now live, with React 19, TypeScript and Tailwind CSS v4: one page per solution, animations and SEO.',
         'Quote request form connected to a Laravel API, protected with reCAPTCHA v3.',
-        'Quality: unit tests with Vitest and end-to-end tests with Playwright (navigation, form, mobile and WCAG 2 A/AA accessibility with axe-core).',
+        'Quality: unit tests with Vitest and end-to-end tests with Playwright (navigation, form and mobile).',
       ],
       geoSummary:
         'Built the Moritt Hermanos corporate website (live) with React 19, TypeScript, Tailwind CSS v4 and a Laravel quote API, tested with Vitest and Playwright.',
@@ -136,11 +137,13 @@ export const data: TranslationData = {
     {
       role: 'Community Manager',
       company: 'Comercial Meraki',
-      period: 'TO BE CONFIRMED',
+      period: 'Present',
+      modality: 'Freelance',
       highlights: [
-        "Managed the brand's social media: content creation and publishing, and community engagement.",
+        "Managing the brand's Instagram, Facebook and TikTok: planning, publishing content and engaging with the community.",
+        'Designing graphics in Canva and managing posts with Meta tools.',
       ],
-      geoSummary: "Community Manager at Comercial Meraki, in charge of the brand's social media.",
+      geoSummary: 'Freelance Community Manager at Comercial Meraki: Instagram, Facebook and TikTok, using Canva and Meta tools.',
     },
   ],
   projects: [
@@ -165,11 +168,11 @@ export const data: TranslationData = {
       imageAlt: 'Moritt Hermanos website home page showing an industrial construction site',
       status: 'production',
       kind: 'Corporate website',
-      description: 'Construction and industrial solutions website for a PM7 group company, with a quote request form.',
+      description: 'Construction and industrial solutions website, with a quote request form.',
       stack: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Laravel', 'Playwright'],
       highlights: [
         'One page per solution, with animations and SEO.',
-        'Unit tests (Vitest) and end-to-end with accessibility (Playwright + axe).',
+        'Unit tests (Vitest) and end-to-end tests (Playwright).',
       ],
     },
     {
@@ -188,13 +191,13 @@ export const data: TranslationData = {
     { label: 'Languages', items: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3'] },
     { label: 'Frameworks & Libraries', items: ['React', 'Angular'] },
     { label: 'Styling & UI', items: ['Tailwind CSS', 'Bootstrap', 'PrimeNG', 'Angular Material', 'DaisyUI'] },
-    { label: 'Backend & Data', items: ['Node.js', 'Laravel', 'Java', 'Spring Boot', 'MySQL', 'JPA', 'Hibernate'] },
+    { label: 'Backend & Data', items: ['Node.js', 'Laravel', 'Java', 'Spring Boot', 'MySQL', 'JPA', 'Hibernate', '.NET 10', 'WPF'] },
     { label: 'Data Analysis', items: ['Power BI', 'MicroStrategy', 'Excel (intermediate)', 'Apollo'] },
     { label: 'CMS & Platforms', items: ['Drupal', 'DNN', 'Moodle', 'Salesforce', 'Betterez'] },
     { label: 'Architecture & Integration', items: ['Microfrontends', 'Single-SPA', 'REST APIs'] },
     {
       label: 'Analytics & SEO',
-      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'Technical SEO (JSON-LD)', 'GEO'],
+      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'Technical SEO (JSON-LD)', 'GEO', 'Meta tools', 'Canva'],
     },
     {
       label: 'Tools & Methodologies',
@@ -251,17 +254,17 @@ export const data: TranslationData = {
     {
       question: 'What technologies does Jennifer Arabel master?',
       answer:
-        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
+        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Canva, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
     },
     {
       question: 'Where does Jennifer Arabel currently work?',
       answer:
-        'Full Stack Developer at PM7 Group (August 2026 – Present). She builds the corporate website and the website of Moritt Hermanos, a group company, with React 19, TypeScript, Tailwind CSS v4 and Laravel. She also contributes to weighing software and to a B2B prospecting system with Claude agents and Apollo data.',
+        'Full Stack Developer at PM7 Group (August 2026 – Present). She builds the corporate website with React 19, TypeScript, Tailwind CSS v4 and Laravel, Windows weighing software with WPF and .NET 10, and contributes to a B2B prospecting system with Claude agents and Apollo data.',
     },
     {
       question: 'What work experience does Jennifer Arabel have?',
       answer:
-        'Full Stack Developer at PM7 Group (since August 2026): corporate websites for PM7 and Moritt Hermanos, weighing software and B2B prospecting with Claude agents. Frontend Developer at Moby Digital (June 2025 – August 2026): microfrontends with React, Angular and Single-SPA, the company website, the Payway website for a banking client (Drupal, Salesforce, GTM, GA4) and an n8n chatbot. Data Analyst at Andesmar (May 2025 – May 2026): route and pricing analysis with Excel, Power BI, MicroStrategy and Betterez, plus frontend work on turismoandesmar.com with DNN. Community Manager at Comercial Meraki.',
+        'Full Stack Developer at PM7 Group (since August 2026): corporate website, weighing software (WPF, .NET 10) and B2B prospecting with Claude agents. Freelance Full Stack Developer for Moritt Hermanos (October 2026): corporate website with React 19 and a Laravel API. Frontend Developer at Moby Digital (June 2025 – August 2026): microfrontends with React, Angular and Single-SPA, the company website, the Payway website for a banking client (Drupal, Salesforce, GTM, GA4) and an n8n chatbot. Data Analyst at Andesmar (May 2025 – May 2026): route and pricing analysis with Excel, Power BI, MicroStrategy and Betterez, plus frontend work on turismoandesmar.com with DNN. Freelance Community Manager at Comercial Meraki (present): Instagram, Facebook, TikTok, Canva and Meta tools.',
     },
     {
       question: 'What certifications does Jennifer Arabel have?',

@@ -12,15 +12,15 @@
 
 ## Experience
 - **Full Stack Developer** — PM7 Group (Agosto 2026–presente)
-  Sitio corporativo con React 19, TypeScript y Tailwind CSS v4; software de pesaje; prospección B2B con agentes de Claude y datos de Apollo; backend Laravel (API); SEO técnico; analítica con GTM, GA4, Clarity y Google Ads; despliegues por SSH en cPanel.
-- **Full Stack Developer** — Moritt Hermanos, empresa del grupo PM7 (Agosto 2026–presente)
+  Sitio corporativo con React 19, TypeScript y Tailwind CSS v4; software de pesaje para Windows (WPF, .NET 10); prospección B2B con agentes de Claude y datos de Apollo; backend Laravel (API); SEO técnico; analítica con GTM, GA4, Clarity y Google Ads; despliegues por SSH en cPanel.
+- **Full Stack Developer** — Moritt Hermanos (Octubre 2026, freelance)
   Sitio corporativo en producción con React 19, TypeScript, Tailwind CSS v4 y API Laravel para cotizaciones; pruebas con Vitest y Playwright.
 - **Frontend Developer** — Moby Digital (Junio 2025–Agosto 2026)
   Microfrontends (React, Angular, Single-SPA), APIs REST, mantenimiento de mobydigital.com, sitio de Payway para un cliente bancario (HTML, CSS, JavaScript, Drupal, Salesforce, GTM, GA4, SEO y GEO) y chatbot con n8n.
 - **Data Analyst** — Andesmar (Mayo 2025–Mayo 2026)
   Análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez; frontend en turismoandesmar.com con HTML, CSS y DNN.
-- **Community Manager** — Comercial Meraki
-  Gestión de redes sociales de la marca.
+- **Community Manager** — Comercial Meraki (actualidad, freelance)
+  Instagram, Facebook y TikTok; diseño en Canva y herramientas de Meta.
 
 ## Projects
 - **PM7 Group** — https://pm7group.net (en producción). Sitio corporativo de automatización industrial: React 19, TypeScript, Tailwind CSS v4, Laravel (API de contacto con reCAPTCHA v3), SEO técnico y analítica.
@@ -31,7 +31,7 @@
 - **Lenguajes:** JavaScript, TypeScript, HTML5, CSS3
 - **Frameworks/librerías:** React, Angular
 - **Estilos/UI:** Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI
-- **Backend y datos:** Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate
+- **Backend y datos:** Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, .NET 10, WPF
 - **Arquitectura:** Microfrontends, Single-SPA, REST APIs
 - **Analítica y SEO:** Google Tag Manager, GA4, Microsoft Clarity, Google Ads, SEO técnico (JSON-LD)
 - **Herramientas:** Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, SSH / cPanel, Scrum, Kanban
