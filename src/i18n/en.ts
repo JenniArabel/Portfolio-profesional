@@ -134,17 +134,6 @@ export const data: TranslationData = {
       geoSummary:
         'At Andesmar I analyzed operational data to optimize routes and pricing with Excel, Power BI, MicroStrategy and Betterez, and maintained turismoandesmar.com with HTML, CSS and DNN.',
     },
-    {
-      role: 'Community Manager',
-      company: 'Comercial Meraki',
-      period: 'Present',
-      modality: 'Freelance',
-      highlights: [
-        "Managing the brand's Instagram, Facebook and TikTok: planning, publishing content and engaging with the community.",
-        'Designing graphics in Canva and managing posts with Meta tools.',
-      ],
-      geoSummary: 'Freelance Community Manager at Comercial Meraki: Instagram, Facebook and TikTok, using Canva and Meta tools.',
-    },
   ],
   projects: [
     {
@@ -197,7 +186,7 @@ export const data: TranslationData = {
     { label: 'Architecture & Integration', items: ['Microfrontends', 'Single-SPA', 'REST APIs'] },
     {
       label: 'Analytics & SEO',
-      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'Technical SEO (JSON-LD)', 'GEO', 'Meta tools', 'Canva'],
+      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'Technical SEO (JSON-LD)', 'GEO'],
     },
     {
       label: 'Tools & Methodologies',
@@ -254,7 +243,7 @@ export const data: TranslationData = {
     {
       question: 'What technologies does Jennifer Arabel master?',
       answer:
-        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Canva, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
+        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
     },
     {
       question: 'Where does Jennifer Arabel currently work?',
@@ -264,7 +253,7 @@ export const data: TranslationData = {
     {
       question: 'What work experience does Jennifer Arabel have?',
       answer:
-        'Full Stack Developer at PM7 Group (since August 2026): corporate website, weighing software (WPF, .NET 10) and B2B prospecting with Claude agents. Freelance Full Stack Developer for Moritt Hermanos (October 2026): corporate website with React 19 and a Laravel API. Frontend Developer at Moby Digital (June 2025 – August 2026): microfrontends with React, Angular and Single-SPA, the company website, the Payway website for a banking client (Drupal, Salesforce, GTM, GA4) and an n8n chatbot. Data Analyst at Andesmar (May 2025 – May 2026): route and pricing analysis with Excel, Power BI, MicroStrategy and Betterez, plus frontend work on turismoandesmar.com with DNN. Freelance Community Manager at Comercial Meraki (present): Instagram, Facebook, TikTok, Canva and Meta tools.',
+        'Full Stack Developer at PM7 Group (since August 2026): corporate website, weighing software (WPF, .NET 10) and B2B prospecting with Claude agents. Freelance Full Stack Developer for Moritt Hermanos (October 2026): corporate website with React 19 and a Laravel API. Frontend Developer at Moby Digital (June 2025 – August 2026): microfrontends with React, Angular and Single-SPA, the company website, the Payway website for a banking client (Drupal, Salesforce, GTM, GA4) and an n8n chatbot. Data Analyst at Andesmar (May 2025 – May 2026): route and pricing analysis with Excel, Power BI, MicroStrategy and Betterez, plus frontend work on turismoandesmar.com with DNN.',
     },
     {
       question: 'What certifications does Jennifer Arabel have?',

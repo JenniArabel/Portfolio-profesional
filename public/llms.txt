@@ -19,8 +19,6 @@
   Microfrontends (React, Angular, Single-SPA), APIs REST, mantenimiento de mobydigital.com, sitio de Payway para un cliente bancario (HTML, CSS, JavaScript, Drupal, Salesforce, GTM, GA4, SEO y GEO) y chatbot con n8n.
 - **Data Analyst** — Andesmar (Mayo 2025–Mayo 2026)
   Análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez; frontend en turismoandesmar.com con HTML, CSS y DNN.
-- **Community Manager** — Comercial Meraki (actualidad, freelance)
-  Instagram, Facebook y TikTok; diseño en Canva y herramientas de Meta.
 
 ## Projects
 - **PM7 Group** — https://pm7group.net (en producción). Sitio corporativo de automatización industrial: React 19, TypeScript, Tailwind CSS v4, Laravel (API de contacto con reCAPTCHA v3), SEO técnico y analítica.

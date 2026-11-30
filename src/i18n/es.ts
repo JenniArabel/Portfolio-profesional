@@ -134,17 +134,6 @@ export const data: TranslationData = {
       geoSummary:
         'En Andesmar analicé datos operativos para optimizar rutas y pricing con Excel, Power BI, MicroStrategy y Betterez, y mantuve el sitio turismoandesmar.com con HTML, CSS y DNN.',
     },
-    {
-      role: 'Community Manager',
-      company: 'Comercial Meraki',
-      period: 'Actualidad',
-      modality: 'Freelance',
-      highlights: [
-        'Gestión de Instagram, Facebook y TikTok de la marca: planificación, publicación de contenido e interacción con la comunidad.',
-        'Diseño de piezas gráficas en Canva y gestión de publicaciones con las herramientas de Meta.',
-      ],
-      geoSummary: 'Community Manager freelance en Comercial Meraki: Instagram, Facebook y TikTok, con Canva y las herramientas de Meta.',
-    },
   ],
   projects: [
     {
@@ -197,7 +186,7 @@ export const data: TranslationData = {
     { label: 'Arquitectura e integración', items: ['Microfrontends', 'Single-SPA', 'REST APIs'] },
     {
       label: 'Analítica y SEO',
-      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'SEO técnico (JSON-LD)', 'GEO', 'Herramientas de Meta', 'Canva'],
+      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'SEO técnico (JSON-LD)', 'GEO'],
     },
     {
       label: 'Herramientas y metodologías',
@@ -254,7 +243,7 @@ export const data: TranslationData = {
     {
       question: '¿Qué tecnologías domina Jennifer Arabel?',
       answer:
-        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Canva, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
+        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
     },
     {
       question: '¿Dónde trabaja Jennifer Arabel actualmente?',
@@ -264,7 +253,7 @@ export const data: TranslationData = {
     {
       question: '¿Qué experiencia laboral tiene Jennifer Arabel?',
       answer:
-        'Full Stack Developer en PM7 Group (desde agosto 2026): sitio corporativo, software de pesaje (WPF, .NET 10) y prospección B2B con agentes de Claude. Full Stack Developer freelance para Moritt Hermanos (Octubre 2026): sitio corporativo con React 19 y API Laravel. Frontend Developer en Moby Digital (Junio 2025 – Agosto 2026): microfrontends con React, Angular y Single-SPA, sitio corporativo, sitio de Payway para un cliente bancario (Drupal, Salesforce, GTM, GA4) y un chatbot con n8n. Data Analyst en Andesmar (Mayo 2025 – Mayo 2026): análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez, y frontend en turismoandesmar.com con DNN. Community Manager freelance en Comercial Meraki (actualidad): Instagram, Facebook, TikTok, Canva y herramientas de Meta.',
+        'Full Stack Developer en PM7 Group (desde agosto 2026): sitio corporativo, software de pesaje (WPF, .NET 10) y prospección B2B con agentes de Claude. Full Stack Developer freelance para Moritt Hermanos (Octubre 2026): sitio corporativo con React 19 y API Laravel. Frontend Developer en Moby Digital (Junio 2025 – Agosto 2026): microfrontends con React, Angular y Single-SPA, sitio corporativo, sitio de Payway para un cliente bancario (Drupal, Salesforce, GTM, GA4) y un chatbot con n8n. Data Analyst en Andesmar (Mayo 2025 – Mayo 2026): análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez, y frontend en turismoandesmar.com con DNN.',
     },
     {
       question: '¿Qué certificaciones tiene Jennifer Arabel?',
