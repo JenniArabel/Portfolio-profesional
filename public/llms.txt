@@ -1,7 +1,7 @@
 # Jennifer Arabel — Full Stack Developer
 
-> Full Stack Developer con experiencia en React, Angular, Node.js, TypeScript y
-> microfrontends. Curicó, Chile.
+> Full Stack Developer con experiencia en React, Angular, TypeScript, Laravel y .NET,
+> además de SEO técnico, analítica web y análisis de datos. Curicó, Chile.
 
 ## Profile
 - Role: Full Stack Developer

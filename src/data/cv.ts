@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Jennifer Arabel',
   title: 'Full Stack Developer',
-  headline: 'React · Angular · TypeScript · Node.js',
+  headline: 'React · Angular · TypeScript · Laravel · .NET',
   location: 'Curicó, Chile',
   email: 'jennifer.arabel@gmail.com',
   phone: '+56 9 3025 4223',

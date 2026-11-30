@@ -95,6 +95,8 @@ export async function buildCvPdf(data: TranslationData, labels: Labels): Promise
   const bullets = (items: string[], size = 9) => {
     const indent = 4.5
     for (const item of items) {
+      // Measure with the same font used to draw, or lines overflow the margin.
+      font('normal', size, BODY)
       const lines = wrap(item, contentWidth - indent)
       ensure(lines.length * LINE)
       font('normal', size, ACCENT)
@@ -163,8 +165,9 @@ export async function buildCvPdf(data: TranslationData, labels: Labels): Promise
 
   // Skills
   heading(labels.technicalSkills)
-  const labelWidth = 44
+  const labelWidth = 50
   data.skillGroups.forEach((group) => {
+    font('normal', 9, BODY)
     const lines = wrap(group.items.join(', '), contentWidth - labelWidth)
     ensure(lines.length * LINE + 1)
     font('bold', 9, INK)

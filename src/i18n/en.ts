@@ -31,7 +31,7 @@ export const ui: UiStrings = {
   },
   projects: {
     title: 'Projects',
-    description: 'Sites and platforms I work on, live or about to launch.',
+    description: "Sites and platforms I've worked on, all live today.",
     production: 'Live',
     soon: 'Coming soon',
     visit: 'Visit site',
@@ -73,9 +73,9 @@ export const ui: UiStrings = {
 
 export const data: TranslationData = {
   summary: [
-    'Full Stack Developer with experience in React, Angular, Node.js, TypeScript and microfrontends architecture, focused on building scalable, maintainable applications aligned with best practices.',
-    'I integrate AI tools (Spec-Driven Development) into my daily workflow to optimize development, automate tasks and improve productivity.',
-    'I also have experience in modern UI development, REST API integration and agile environments (Scrum), applying best practices and Clean Code and SOLID principles.',
+    'Full Stack Developer with experience in React, Angular and TypeScript on the frontend, Laravel and Node.js on the backend, and .NET for desktop applications, focused on building scalable, maintainable websites and applications aligned with best practices.',
+    'I combine development with data and digital marketing: analysis with Power BI and MicroStrategy, technical SEO and GEO, and conversion tracking with GTM, GA4, Microsoft Clarity and Google Ads.',
+    'I use AI in my daily work, from Spec-Driven Development to teams of Claude agents that automate sales processes, and I work in agile teams (Scrum) applying Clean Code and SOLID.',
   ],
   experience: [
     {
@@ -229,16 +229,17 @@ export const data: TranslationData = {
     { id: 'contacto', label: 'Contact' },
   ],
   aboutBullets: [
-    'Full stack: React and Angular on the frontend, Node.js and Laravel on the backend',
-    'Microfrontends, Single-SPA with React and Angular',
-    'Technical SEO and web analytics (GTM, GA4, Clarity)',
-    'Agile Methodologies (Scrum)',
+    'Full stack: React and Angular on the frontend; Laravel, Node.js and .NET on the backend',
+    'Microfrontends with Single-SPA, React and Angular',
+    'Technical SEO, GEO and web analytics (GTM, GA4, Clarity, Google Ads)',
+    'Data analysis with Power BI and MicroStrategy',
+    'Applied AI: Claude agents and Spec-Driven Development',
   ],
   faq: [
     {
       question: 'Who is Jennifer Arabel?',
       answer:
-        'Full Stack Developer with experience in React, Angular, Node.js, TypeScript and microfrontends architecture, focused on building scalable, maintainable applications aligned with best practices. She integrates AI tools (Spec-Driven Development) into her daily workflow to optimize development, automate tasks and improve productivity.',
+        'Full Stack Developer with experience in React, Angular and TypeScript on the frontend, Laravel and Node.js on the backend, and .NET for desktop applications, focused on building scalable, maintainable websites and applications aligned with best practices. She integrates AI tools (Spec-Driven Development) into her daily workflow to optimize development, automate tasks and improve productivity.',
     },
     {
       question: 'What technologies does Jennifer Arabel master?',
@@ -276,7 +277,7 @@ export const data: TranslationData = {
     {
       question: 'Is Jennifer Arabel available for hire?',
       answer:
-        'Yes, Jennifer Arabel is open to new opportunities as a Full Stack or Frontend Developer, both remote and hybrid positions in Chile or internationally. Contact her at jennifer.arabel@gmail.com or via LinkedIn.',
+        'Yes, Jennifer Arabel is open to new opportunities as a Full Stack or Frontend Developer, as well as web analytics, data or digital marketing roles, both remote and hybrid positions in Chile or internationally. Contact her at jennifer.arabel@gmail.com or via LinkedIn.',
     },
     {
       question: 'Does Jennifer Arabel work remotely?',

@@ -31,7 +31,7 @@ export const ui: UiStrings = {
   },
   projects: {
     title: 'Proyectos',
-    description: 'Sitios y plataformas en los que trabajo, publicados o próximos a salir a producción.',
+    description: 'Sitios y plataformas en los que he trabajado, hoy en producción.',
     production: 'En producción',
     soon: 'Próximamente',
     visit: 'Visitar sitio',
@@ -73,9 +73,9 @@ export const ui: UiStrings = {
 
 export const data: TranslationData = {
   summary: [
-    'Full Stack Developer con experiencia en React, Angular, Node.js, TypeScript y arquitectura de microfrontends, enfocada en construir aplicaciones escalables, mantenibles y alineadas a buenas prácticas.',
-    'Integro herramientas de IA (Spec-Driven Development) en mi flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
-    'Además cuento con experiencia en desarrollo de interfaces modernas, integración de APIs REST y trabajo en entornos ágiles (Scrum), aplicando buenas prácticas y principios de Clean Code y SOLID.',
+    'Full Stack Developer con experiencia en React, Angular y TypeScript en el frontend, Laravel y Node.js en el backend, y .NET para aplicaciones de escritorio, enfocada en construir sitios y aplicaciones escalables, mantenibles y alineados a buenas prácticas.',
+    'Combino el desarrollo con datos y marketing digital: análisis con Power BI y MicroStrategy, SEO técnico y GEO, y medición de conversiones con GTM, GA4, Microsoft Clarity y Google Ads.',
+    'Integro la IA en mi trabajo diario, desde Spec-Driven Development hasta equipos de agentes de Claude que automatizan procesos comerciales, y trabajo en equipos ágiles (Scrum) aplicando Clean Code y SOLID.',
   ],
   experience: [
     {
@@ -229,16 +229,17 @@ export const data: TranslationData = {
     { id: 'contacto', label: 'Contacto' },
   ],
   aboutBullets: [
-    'Full stack: React y Angular en el frontend, Node.js y Laravel en el backend',
-    'Microfrontends, Single-SPA con React y Angular',
-    'SEO técnico y analítica web (GTM, GA4, Clarity)',
-    'Metodologías Ágiles (Scrum)',
+    'Full stack: React y Angular en el frontend; Laravel, Node.js y .NET en el backend',
+    'Microfrontends con Single-SPA, React y Angular',
+    'SEO técnico, GEO y analítica web (GTM, GA4, Clarity, Google Ads)',
+    'Análisis de datos con Power BI y MicroStrategy',
+    'IA aplicada: agentes de Claude y Spec-Driven Development',
   ],
   faq: [
     {
       question: '¿Quién es Jennifer Arabel?',
       answer:
-        'Full Stack Developer con experiencia en React, Angular, Node.js, TypeScript y arquitectura de microfrontends, enfocada en construir aplicaciones escalables, mantenibles y alineadas a buenas prácticas. Integra herramientas de IA (Spec-Driven Development) en su flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
+        'Full Stack Developer con experiencia en React, Angular y TypeScript en el frontend, Laravel y Node.js en el backend, y .NET para aplicaciones de escritorio, enfocada en construir sitios y aplicaciones escalables, mantenibles y alineados a buenas prácticas. Integra herramientas de IA (Spec-Driven Development) en su flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
     },
     {
       question: '¿Qué tecnologías domina Jennifer Arabel?',
@@ -277,7 +278,7 @@ export const data: TranslationData = {
     {
       question: '¿Jennifer Arabel está disponible para trabajar?',
       answer:
-        'Sí, Jennifer Arabel está abierta a nuevas oportunidades laborales como Full Stack o Frontend Developer, tanto en modalidad remota como híbrida en Chile. Puede contactarla en jennifer.arabel@gmail.com o mediante su perfil de LinkedIn.',
+        'Sí, Jennifer Arabel está abierta a nuevas oportunidades laborales como Full Stack o Frontend Developer, y en roles de analítica web, datos o marketing digital, tanto en modalidad remota como híbrida en Chile. Puede contactarla en jennifer.arabel@gmail.com o mediante su perfil de LinkedIn.',
     },
     {
       question: '¿Jennifer Arabel trabaja de forma remota?',
