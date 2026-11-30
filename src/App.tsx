@@ -11,6 +11,7 @@ import { Navbar } from './components/Navbar'
 import { Seo } from './components/Seo'
 import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
+import { WhatsAppButton } from './components/WhatsAppButton'
 import { useReveal } from './hooks/useReveal'
 import { useScrollDepth } from './hooks/useScrollDepth'
 
@@ -40,6 +41,7 @@ function App() {
           <Contact />
         </main>
         <Footer />
+        <WhatsAppButton />
         <ConsentBanner />
       </div>
     </ThemeProvider>
