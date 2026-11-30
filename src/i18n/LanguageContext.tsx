@@ -1,5 +1,5 @@
 /* eslint-disable react-refresh/only-export-components */
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { ui as esUi, data as esData } from './es'
 import { ui as enUi, data as enData } from './en'
 import { meta } from './meta'
@@ -19,8 +19,20 @@ export type TranslationData = {
     role: string
     company: string
     period: string
+    modality?: string
     highlights: string[]
     geoSummary: string
+  }[]
+  projects: {
+    name: string
+    url: string
+    image: string
+    imageAlt: string
+    status: 'production' | 'soon'
+    kind: string
+    description: string
+    stack: string[]
+    highlights: string[]
   }[]
   skillGroups: { label: string; items: string[] }[]
   education: { degree: string; institution: string; period: string }[]
@@ -49,6 +61,7 @@ export type UiStrings = {
   about: { title: string; focus: string; quickSummary: string }
   skills: { title: string; description: string; softSkills: string }
   experience: { title: string; description: string }
+  projects: { title: string; description: string; production: string; soon: string; visit: string }
   education: { title: string; description: string; certifications: string }
   contact: {
     title: string
@@ -67,7 +80,7 @@ export type UiStrings = {
     education: string
     certifications: string
   }
-  interactiveBanner: { title: string; description: string; button: string }
+  consent: { label: string; message: string; accept: string; reject: string }
   seo: { websiteName: string }
 }
 
@@ -117,6 +130,7 @@ export function LanguageProvider({
   initialLocale?: Locale
 }) {
   const [locale, setLocaleState] = useState<Locale>(() => getInitialLocale(initialLocale))
+  const previousLocale = useRef(locale)
 
   const setLocale = (next: Locale) => {
     setLocaleState(next)
@@ -151,10 +165,14 @@ export function LanguageProvider({
     const titleTag = document.querySelector('title')
     if (titleTag) titleTag.textContent = title
 
-    trackEvent('virtual_page_view', {
-      page_title: document.title,
-      page_location: window.location.href,
-    })
+    // The first page_view is sent by the Google tag on load; only report real language switches.
+    if (previousLocale.current !== locale) {
+      previousLocale.current = locale
+      trackEvent('virtual_page_view', {
+        page_title: document.title,
+        page_location: window.location.href,
+      })
+    }
   }, [locale])
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>

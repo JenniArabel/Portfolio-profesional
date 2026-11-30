@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { trackEvent } from './useTrack'
 
-const SECTION_IDS = ['inicio', 'sobre-mi', 'experiencia', 'habilidades', 'formacion', 'contacto']
+const SECTION_IDS = ['inicio', 'sobre-mi', 'experiencia', 'proyectos', 'habilidades', 'formacion', 'contacto']
 
 export function useScrollDepth() {
   const tracked = useRef(new Set<string>())

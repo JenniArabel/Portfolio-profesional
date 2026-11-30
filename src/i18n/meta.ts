@@ -4,19 +4,19 @@ export type LocaleMeta = {
   ogLocale: string
 }
 
-const TITLE = 'Jennifer Arabel | Frontend Developer — React & Angular'
+const TITLE = 'Jennifer Arabel | Full Stack Developer — React, Angular & TypeScript'
 
 export const meta: Record<'es' | 'en', LocaleMeta> = {
   es: {
     title: TITLE,
     description:
-      'Jennifer Arabel — Frontend Developer especializada en React, Angular y TypeScript. Experiencia en microfrontends, Single-SPA y APIs REST. Curicó, Chile.',
+      'Jennifer Arabel — Full Stack Developer en Curicó, Chile: React, Angular, TypeScript, Laravel y .NET. SEO técnico, analítica web y análisis de datos.',
     ogLocale: 'es_CL',
   },
   en: {
     title: TITLE,
     description:
-      'Jennifer Arabel — Frontend Developer specialized in React, Angular and TypeScript. Experience in microfrontends, Single-SPA and REST APIs. Available for remote work.',
+      'Jennifer Arabel — Full Stack Developer based in Curicó, Chile: React, Angular, TypeScript, Laravel and .NET. Technical SEO, web analytics and data analysis. Open to remote work.',
     ogLocale: 'en_US',
   },
 }

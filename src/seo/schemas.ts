@@ -40,7 +40,7 @@ export function buildWebsiteSchema(data: TranslationData, locale: Locale) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Jennifer Arabel | Frontend Developer',
+    name: 'Jennifer Arabel | Full Stack Developer',
     url: siteUrl,
     description: data.summary[0],
     inLanguage: locale === 'es' ? 'es-CL' : 'en-US',

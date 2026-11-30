@@ -2,7 +2,7 @@ import { cleanup, render } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { useScrollDepth } from './useScrollDepth'
 
-const SECTION_IDS = ['inicio', 'sobre-mi', 'experiencia', 'habilidades', 'formacion', 'contacto']
+const SECTION_IDS = ['inicio', 'sobre-mi', 'experiencia', 'proyectos', 'habilidades', 'formacion', 'contacto']
 
 type SimEntry = { target: { id: string }; isIntersecting: boolean }
 

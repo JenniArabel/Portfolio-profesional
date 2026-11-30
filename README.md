@@ -29,6 +29,7 @@ npm run dev    # Servidor de desarrollo con recarga en caliente
 npm run build  # Compilación para producción (client + SSR bundle + prerender estático por idioma)
 npm run preview # Previsualiza el build localmente
 npm run lint   # Ejecuta ESLint
+npm test       # Tests con Vitest
 ```
 
 ## Rutas por idioma y prerender (SEO)
@@ -56,6 +57,14 @@ El sitio sirve dos URLs indexables por Google:
 | `sitemap.xml` | `public/sitemap.xml` | Dos URLs con alternates `hreflang` |
 
 Para validar el structured data: [Rich Results Test](https://search.google.com/test/rich-results).
+
+## Analítica (GTM y GA4)
+
+El sitio publica eventos en el `dataLayer` y define Consent Mode v2 (todo denegado hasta que el visitante acepta el aviso de cookies). La guía de configuración y un contenedor de GTM importable están en [`docs/gtm-setup.md`](docs/gtm-setup.md) y `docs/gtm-container.json` (se regenera con `node scripts/build-gtm-container.mjs`).
+
+## Proyectos
+
+Las vistas previas están en `public/projects/` (WebP 960×600). Los textos y enlaces viven en `src/i18n/es.ts` y `en.ts` (`projects`). Cuando un sitio salga a producción, cambia su `status` a `'production'`.
 
 ## Dominio
 

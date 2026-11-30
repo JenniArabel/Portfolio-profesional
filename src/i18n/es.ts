@@ -22,12 +22,19 @@ export const ui: UiStrings = {
   },
   skills: {
     title: 'Skills técnicas',
-    description: 'Stack y herramientas alineadas a desarrollo frontend, integración y calidad de código.',
+    description: 'Stack y herramientas de desarrollo full stack: frontend, backend, integración, analítica y calidad de código.',
     softSkills: 'Soft skills',
   },
   experience: {
     title: 'Experiencia profesional',
-    description: 'Roles recientes donde combino frontend, datos y automatización.',
+    description: 'Roles recientes donde combino frontend, backend, datos y automatización.',
+  },
+  projects: {
+    title: 'Proyectos',
+    description: 'Sitios y plataformas en los que he trabajado, hoy en producción.',
+    production: 'En producción',
+    soon: 'Próximamente',
+    visit: 'Visitar sitio',
   },
   education: {
     title: 'Educación',
@@ -53,79 +60,156 @@ export const ui: UiStrings = {
     education: 'Formación',
     certifications: 'Certificaciones',
   },
-  interactiveBanner: {
-    title: '¿Me ayudas a crecer?',
-    description: 'Interactúa con este botón y genera datos para mi Google Analytics',
-    button: 'Dale impulso',
+  consent: {
+    label: 'Preferencias de cookies',
+    message: 'Uso cookies de analítica para entender cómo se usa este sitio y mejorarlo. Puedes aceptarlas o rechazarlas.',
+    accept: 'Aceptar',
+    reject: 'Rechazar',
   },
   seo: {
-    websiteName: 'Jennifer Arabel | Frontend Developer',
+    websiteName: 'Jennifer Arabel | Full Stack Developer',
   },
 }
 
 export const data: TranslationData = {
   summary: [
-    'Frontend Developer Junior con experiencia en React, Angular y arquitectura de microfrontends, enfocada en construir aplicaciones escalables, mantenibles y alineadas a buenas prácticas.',
-    'Integro herramientas de Inteligencia Artificial en mi flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
-    'Experiencia en desarrollo de interfaces modernas, integración de APIs REST y trabajo en entornos ágiles (Scrum), aplicando principios de Clean Code y SOLID.',
+    'Full Stack Developer con experiencia en React, Angular y TypeScript en el frontend, Laravel y Node.js en el backend, y .NET para aplicaciones de escritorio, enfocada en construir sitios y aplicaciones escalables, mantenibles y alineados a buenas prácticas.',
+    'Combino el desarrollo con datos y marketing digital: análisis con Power BI y MicroStrategy, SEO técnico y GEO, y medición de conversiones con GTM, GA4, Microsoft Clarity y Google Ads.',
+    'Integro la IA en mi trabajo diario, desde Spec-Driven Development hasta equipos de agentes de Claude que automatizan procesos comerciales, y trabajo en equipos ágiles (Scrum) aplicando Clean Code y SOLID.',
   ],
   experience: [
     {
-      role: 'Frontend Developer Junior',
-      company: 'Moby Digital',
-      period: 'Junio 2025 – Actualidad',
+      role: 'Full Stack Developer',
+      company: 'PM7 Group',
+      period: 'Agosto 2026 – Actualidad',
       highlights: [
-        'Desarrollo de aplicaciones bajo arquitectura de microfrontends con React, Angular y Single-SPA.',
-        'Interfaces responsivas y reutilizables con HTML5, CSS3, TypeScript, Bootstrap y Tailwind CSS.',
-        'Integración de APIs REST con gestión clara de datos y comunicación con backend.',
-        'Buenas prácticas (Clean Code, SOLID) para mejorar la mantenibilidad del código.',
-        'Equipos ágiles bajo Scrum (dailies, planning, retrospectivas).',
-        'Control de versiones con Git, GitFlow y Bitbucket.',
-        'IA para optimizar desarrollo, debugging y generación de código; automatización de tareas repetitivas.',
+        'Sitio corporativo (pm7group.net) y nuevos proyectos web con React 19, TypeScript, Tailwind CSS v4 y Framer Motion, con pruebas en Vitest y React Testing Library.',
+        'Desarrollo de un software de pesaje de escritorio para Windows con WPF y .NET 10.',
+        'Prospección comercial B2B con IA: junto a un equipo de agentes de Claude, consumo de la base de datos de Apollo para identificar contactos corporativos y enviarles correos personalizados.',
+        'Backend en Laravel como API REST para el formulario de contacto; despliegues por SSH y cPanel (subdominios, DNS y correos).',
+        'SEO técnico (react-helmet-async, JSON-LD, sitemap, Search Console) y medición de conversiones con GTM, GA4, Microsoft Clarity y Google Ads.',
       ],
       geoSummary:
-        'Desarrollo aplicaciones con microfrontends usando React, Angular y Single-SPA. Integro APIs REST, aplico Clean Code y SOLID, y trabajo bajo Scrum.',
+        'En PM7 Group desarrollo el sitio corporativo con React 19 y TypeScript, desarrollo un software de pesaje en WPF y .NET 10, y participo en un sistema de prospección B2B con agentes de Claude y datos de Apollo, además de SEO técnico, analítica y despliegues.',
+    },
+    {
+      role: 'Full Stack Developer',
+      company: 'Moritt Hermanos',
+      period: 'Octubre 2026',
+      modality: 'Freelance',
+      highlights: [
+        'Desarrollo del sitio corporativo moritthermanos.com, ya en producción, con React 19, TypeScript y Tailwind CSS v4: una página por solución, animaciones y SEO.',
+        'Formulario de cotización conectado a una API en Laravel, protegido con reCAPTCHA v3.',
+        'Calidad: pruebas unitarias con Vitest y end-to-end con Playwright (navegación, formulario y versión móvil).',
+      ],
+      geoSummary:
+        'Desarrollé el sitio corporativo de Moritt Hermanos (en producción) con React 19, TypeScript, Tailwind CSS v4 y una API Laravel para cotizaciones, con pruebas en Vitest y Playwright.',
+    },
+    {
+      role: 'Frontend Developer',
+      company: 'Moby Digital',
+      period: 'Junio 2025 – Agosto 2026',
+      modality: 'Remoto · part-time hasta nov. 2025, luego full-time',
+      highlights: [
+        'Aplicaciones con arquitectura de microfrontends en React, Angular y Single-SPA, con interfaces responsivas (TypeScript, Tailwind CSS, Bootstrap, Angular Material) e integración de APIs REST.',
+        'Mantenimiento del sitio corporativo de la empresa (mobydigital.com).',
+        'Cliente del sector bancario: rebranding completo del sitio de Payway (payway.com.ar) y mantenimiento de New Pay y Banelco. Formularios, landings y FAQs con HTML, CSS, JavaScript y Drupal, integrados con Salesforce, con medición en GTM y GA4 y optimización SEO y GEO.',
+        'Chatbot de atención al cliente con n8n (feb. 2026): flujos automáticos por email, WhatsApp y llamadas, conectados a la base de clientes.',
+        'Trabajo en equipo bajo Scrum con Clean Code, SOLID, Git, GitFlow y Bitbucket.',
+      ],
+      geoSummary:
+        'En Moby Digital desarrollé microfrontends con React, Angular y Single-SPA, mantuve el sitio corporativo, trabajé en el sitio de Payway (Drupal, Salesforce, GTM, GA4, SEO y GEO) y creé un chatbot con n8n.',
     },
     {
       role: 'Data Analyst',
       company: 'Andesmar',
       period: 'Mayo 2025 – Mayo 2026',
+      modality: 'Presencial full-time hasta nov. 2025 · remoto part-time desde dic. 2025',
       highlights: [
-        'Análisis de datos operativos para optimización de rutas y estrategias de pricing.',
-        'Procesamiento de datos históricos y actuales para decisiones estratégicas.',
-        'Reportes y visualizaciones de métricas clave.',
-        'Soporte a plataformas digitales y gestión de información.',
+        'Análisis de datos operativos para optimizar rutas y estrategias de pricing, con Excel (nivel intermedio), Power BI y MicroStrategy.',
+        'Gestión de información operativa en Betterez, el SaaS de transporte y logística de la empresa.',
+        'Reportes y visualizaciones de métricas clave para la toma de decisiones.',
+        'Tareas de frontend en turismoandesmar.com: cambios y nuevas secciones con HTML y CSS sobre el gestor de contenidos DNN.',
       ],
       geoSummary:
-        'Analicé datos operativos para optimizar rutas y estrategias de pricing en el sector de transporte. Generé reportes y visualizaciones para la toma de decisiones estratégicas.',
+        'En Andesmar analicé datos operativos para optimizar rutas y pricing con Excel, Power BI, MicroStrategy y Betterez, y mantuve el sitio turismoandesmar.com con HTML, CSS y DNN.',
+    },
+  ],
+  projects: [
+    {
+      name: 'PM7 Group',
+      url: 'https://pm7group.net',
+      image: '/projects/pm7.webp',
+      imageAlt: 'Página de inicio del sitio de PM7 Group con una planta industrial de pesaje',
+      status: 'production',
+      kind: 'Sitio corporativo',
+      description: 'Sitio de PM7 Group, integrador de automatización industrial, con API propia para el formulario de contacto.',
+      stack: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Laravel', 'GTM / GA4'],
+      highlights: [
+        'SEO técnico, prerender y JSON-LD.',
+        'API Laravel con reCAPTCHA v3 y analítica de conversión.',
+      ],
     },
     {
-      role: 'Chatbot Developer',
-      company: 'Moby Digital',
-      period: 'Febrero 2026',
+      name: 'Moritt Hermanos',
+      url: 'https://moritthermanos.com',
+      image: '/projects/moritt.webp',
+      imageAlt: 'Página de inicio del sitio de Moritt Hermanos con una obra de construcción industrial',
+      status: 'production',
+      kind: 'Sitio corporativo',
+      description: 'Sitio de construcción y soluciones industriales, con formulario de cotización.',
+      stack: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Laravel', 'Playwright'],
       highlights: [
-        'Chatbot de atención al cliente con n8n.',
-        'Flujos automatizados para notificaciones por email, WhatsApp y llamadas.',
-        'Integración con base de datos de clientes para personalizar comunicaciones y acciones automáticas.',
-        'Workflows basados en eventos y reglas de negocio multicanal.',
-        'Optimización de procesos de contacto con clientes mediante automatización.',
+        'Una página por solución, con animaciones y SEO.',
+        'Tests unitarios (Vitest) y end-to-end (Playwright).',
       ],
-      geoSummary:
-        'Desarrollé chatbots de atención al cliente con n8n e integré flujos automatizados multicanal (email, WhatsApp y llamadas) con bases de datos de clientes.',
+    },
+    {
+      name: 'Payway',
+      url: 'https://www.payway.com.ar/vende-con-payway/',
+      image: '/projects/payway.png',
+      imageAlt: 'Landing "Vendé con Payway" con un formulario para pedir una terminal de pago',
+      status: 'production',
+      kind: 'Sitio corporativo · sector bancario',
+      description: 'Sitio de Payway, plataforma de pagos de Argentina, en el que trabajé desde Moby Digital para un cliente del sector bancario.',
+      stack: ['Drupal', 'HTML', 'CSS', 'JavaScript', 'Salesforce', 'GTM / GA4'],
+      highlights: [
+        'Participación en el rebranding completo del sitio de Payway.',
+        'Mantenimiento de los sitios de New Pay y Banelco.',
+        'Formularios y landings conectados a Salesforce, con medición en GTM y GA4 y optimización SEO y GEO.',
+      ],
+    },
+    {
+      name: 'MobyLearn',
+      url: 'https://learn.mobydigital.com/login/index.php',
+      image: '/projects/mobylearn.webp',
+      imageAlt: 'Pantalla de inicio de sesión de MobyLearn, la plataforma de aprendizaje de Moby Digital',
+      status: 'production',
+      kind: 'Plataforma de aprendizaje',
+      description: 'Plataforma de aprendizaje interna de Moby Digital, sobre Moodle.',
+      stack: ['Moodle', 'OAuth 2', 'LMS'],
+      highlights: ['Configuración, diseño y autenticación (OAuth 2) desde el inicio del desarrollo.'],
     },
   ],
   skillGroups: [
     { label: 'Lenguajes', items: ['JavaScript', 'TypeScript', 'HTML5', 'CSS3'] },
-    { label: 'Frameworks y UI', items: ['Angular', 'React', 'Tailwind CSS', 'Bootstrap', 'PrimeNG'] },
-    { label: 'Backend y datos', items: ['Java', 'Spring Boot', 'MySQL', 'JPA', 'Hibernate'] },
+    { label: 'Frameworks y librerías', items: ['React', 'Angular'] },
+    { label: 'Estilos y UI', items: ['Tailwind CSS', 'Bootstrap', 'PrimeNG', 'Angular Material', 'DaisyUI'] },
+    { label: 'Backend y datos', items: ['Node.js', 'Laravel', 'Java', 'Spring Boot', 'MySQL', 'JPA', 'Hibernate', '.NET 10', 'WPF'] },
+    { label: 'Análisis de datos', items: ['Power BI', 'MicroStrategy', 'Excel (intermedio)', 'Apollo'] },
+    { label: 'CMS y plataformas', items: ['Drupal', 'DNN', 'Moodle', 'Salesforce', 'Betterez'] },
     { label: 'Arquitectura e integración', items: ['Microfrontends', 'Single-SPA', 'REST APIs'] },
     {
+      label: 'Analítica y SEO',
+      items: ['Google Tag Manager', 'GA4', 'Microsoft Clarity', 'Google Ads', 'SEO técnico (JSON-LD)', 'GEO'],
+    },
+    {
       label: 'Herramientas y metodologías',
-      items: ['Git', 'GitFlow', 'Bitbucket', 'Postman', 'DBeaver', 'Trello', 'n8n', 'Scrum', 'Kanban'],
+      items: ['Git', 'GitFlow', 'Bitbucket', 'Postman', 'DBeaver', 'Trello', 'n8n', 'SSH / cPanel', 'Scrum', 'Kanban'],
     },
     {
       label: 'IA y automatización',
-      items: ['Asistencia con IA en código', 'Debugging asistido', 'Automatización de procesos'],
+      items: ['Claude (Anthropic)', 'ChatGPT (OpenAI)', 'Google Gemini', 'GitHub Copilot', 'Agentes de IA', 'Spec-Driven Development'],
     },
   ],
   education: [
@@ -149,41 +233,43 @@ export const data: TranslationData = {
     'Adaptabilidad',
     'Resolución de problemas',
     'Aprendizaje continuo',
-    'Autodidacta',
   ],
   navLinks: [
     { id: 'inicio', label: 'Inicio' },
     { id: 'sobre-mi', label: 'Perfil' },
     { id: 'experiencia', label: 'Experiencia' },
+    { id: 'proyectos', label: 'Proyectos' },
     { id: 'habilidades', label: 'Skills' },
     { id: 'formacion', label: 'Formación' },
     { id: 'contacto', label: 'Contacto' },
   ],
   aboutBullets: [
-    'Microfrontends, Single-SPA con React y Angular',
-    'Consumo y manejo de APIs REST',
-    'Metodologías Ágiles (Scrum)',
+    'Full stack: React y Angular en el frontend; Laravel, Node.js y .NET en el backend',
+    'Microfrontends con Single-SPA, React y Angular',
+    'SEO técnico, GEO y analítica web (GTM, GA4, Clarity, Google Ads)',
+    'Análisis de datos con Power BI y MicroStrategy',
+    'IA aplicada: agentes de Claude y Spec-Driven Development',
   ],
   faq: [
     {
       question: '¿Quién es Jennifer Arabel?',
       answer:
-        'Frontend Developer Junior con experiencia en React, Angular y arquitectura de microfrontends, enfocada en construir aplicaciones escalables, mantenibles y alineadas a buenas prácticas. Integro herramientas de Inteligencia Artificial en mi flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
+        'Full Stack Developer con experiencia en React, Angular y TypeScript en el frontend, Laravel y Node.js en el backend, y .NET para aplicaciones de escritorio, enfocada en construir sitios y aplicaciones escalables, mantenibles y alineados a buenas prácticas. Integra herramientas de IA (Spec-Driven Development) en su flujo de trabajo diario para optimizar el desarrollo, automatizar tareas y mejorar la productividad.',
     },
     {
       question: '¿Qué tecnologías domina Jennifer Arabel?',
       answer:
-        'JavaScript, TypeScript, HTML5, CSS3, Angular, React, Tailwind CSS, Bootstrap, PrimeNG, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
+        'JavaScript, TypeScript, HTML5, CSS3, React, Angular, Tailwind CSS, Bootstrap, PrimeNG, Angular Material, DaisyUI, Node.js, Laravel, Java, Spring Boot, MySQL, JPA, Hibernate, Microfrontends, Single-SPA, REST APIs, Google Tag Manager, GA4, Microsoft Clarity, Google Ads, Power BI, MicroStrategy, Excel, Drupal, DNN, Salesforce, .NET 10, WPF, Git, GitFlow, Bitbucket, Postman, DBeaver, Trello, n8n, Scrum, Kanban.',
     },
     {
       question: '¿Dónde trabaja Jennifer Arabel actualmente?',
       answer:
-        'Frontend Developer Junior en Moby Digital (Junio 2025 – Actualidad). Desarrollo aplicaciones con microfrontends usando React, Angular y Single-SPA. Integro APIs REST, aplico Clean Code y SOLID, y trabajo bajo Scrum.',
+        'Full Stack Developer en PM7 Group (Agosto 2026 – Actualidad). Desarrolla el sitio corporativo con React 19, TypeScript, Tailwind CSS v4 y Laravel, un software de pesaje para Windows con WPF y .NET 10, y participa en un sistema de prospección B2B con agentes de Claude y datos de Apollo.',
     },
     {
       question: '¿Qué experiencia laboral tiene Jennifer Arabel?',
       answer:
-        'Frontend Developer Junior en Moby Digital: Desarrollo aplicaciones con microfrontends usando React, Angular y Single-SPA. Integro APIs REST, aplico Clean Code y SOLID, y trabajo bajo Scrum. Data Analyst en Andesmar: Analicé datos operativos para optimizar rutas y estrategias de pricing en el sector de transporte. Chatbot Developer en Moby Digital: Desarrollé chatbots de atención al cliente con n8n e integré flujos automatizados multicanal.',
+        'Full Stack Developer en PM7 Group (desde agosto 2026): sitio corporativo, software de pesaje (WPF, .NET 10) y prospección B2B con agentes de Claude. Full Stack Developer freelance para Moritt Hermanos (Octubre 2026): sitio corporativo con React 19 y API Laravel. Frontend Developer en Moby Digital (Junio 2025 – Agosto 2026): microfrontends con React, Angular y Single-SPA, sitio corporativo, sitio de Payway para un cliente bancario (Drupal, Salesforce, GTM, GA4) y un chatbot con n8n. Data Analyst en Andesmar (Mayo 2025 – Mayo 2026): análisis de rutas y pricing con Excel, Power BI, MicroStrategy y Betterez, y frontend en turismoandesmar.com con DNN.',
     },
     {
       question: '¿Qué certificaciones tiene Jennifer Arabel?',
@@ -202,12 +288,12 @@ export const data: TranslationData = {
     {
       question: '¿Cuáles son las habilidades blandas de Jennifer Arabel?',
       answer:
-        'Trabajo en equipo, Comunicación efectiva, Adaptabilidad, Resolución de problemas, Aprendizaje continuo, Autodidacta.',
+        'Trabajo en equipo, Comunicación efectiva, Adaptabilidad, Resolución de problemas, Aprendizaje continuo.',
     },
     {
       question: '¿Jennifer Arabel está disponible para trabajar?',
       answer:
-        'Sí, Jennifer Arabel está abierta a nuevas oportunidades laborales como Frontend Developer, tanto en modalidad remota como híbrida en Chile. Puede contactarla en jennifer.arabel@gmail.com o mediante su perfil de LinkedIn.',
+        'Sí, Jennifer Arabel está abierta a nuevas oportunidades laborales como Full Stack o Frontend Developer, y en roles de analítica web, datos o marketing digital, tanto en modalidad remota como híbrida en Chile. Puede contactarla en jennifer.arabel@gmail.com o mediante su perfil de LinkedIn.',
     },
     {
       question: '¿Jennifer Arabel trabaja de forma remota?',
@@ -217,7 +303,7 @@ export const data: TranslationData = {
     {
       question: '¿Qué tipo de proyectos busca Jennifer Arabel?',
       answer:
-        'Proyectos de desarrollo frontend con React o Angular, preferentemente con arquitecturas modernas como microfrontends o SPA, equipos ágiles y buenas prácticas de ingeniería de software.',
+        'Proyectos de desarrollo full stack o frontend con React o Angular y backends en Node.js o Laravel, preferentemente con arquitecturas modernas como microfrontends o SPA, equipos ágiles y buenas prácticas de ingeniería de software.',
     },
   ],
 }

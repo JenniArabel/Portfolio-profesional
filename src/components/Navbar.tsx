@@ -30,7 +30,7 @@ export function Navbar() {
           href="#inicio"
           className="font-display text-sm font-semibold tracking-tight text-text-heading focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
         >
-          JA<span className="text-fuchsia-400">.</span>
+          JA<span className="text-accent">.</span>
         </a>
 
         <nav className="hidden items-center gap-1 md:flex" aria-label={t('nav.mainNav')}>
@@ -39,7 +39,7 @@ export function Navbar() {
               key={link.id}
               href={`#${link.id}`}
               onClick={() => trackEvent('click_nav', { section: link.id })}
-              className="rounded-lg px-3 py-2 text-sm text-text-muted transition hover:bg-surface-card hover:text-fuchsia-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+              className="rounded-lg px-3 py-2 text-sm text-text-muted transition hover:bg-surface-card hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
             >
               {link.label}
             </a>
@@ -50,18 +50,18 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setLocale(locale === 'es' ? 'en' : 'es')}
-            className="inline-flex items-center justify-center rounded-lg border border-border bg-surface-card/60 px-2.5 py-2 text-xs font-semibold tracking-wider text-text-muted transition hover:bg-surface-hover hover:text-fuchsia-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+            className="inline-flex items-center justify-center rounded-lg border border-border bg-surface-card/60 px-2.5 py-2 text-xs font-semibold tracking-wider text-text-muted transition hover:bg-surface-hover hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
             aria-label={t('nav.switchLang')}
           >
-            <span className={locale === 'es' ? 'text-fuchsia-400' : ''}>ES</span>
+            <span className={locale === 'es' ? 'text-accent' : ''}>ES</span>
             <span className="mx-1 text-text-subtle">/</span>
-            <span className={locale === 'en' ? 'text-fuchsia-400' : ''}>EN</span>
+            <span className={locale === 'en' ? 'text-accent' : ''}>EN</span>
           </button>
 
           <button
             type="button"
             onClick={toggle}
-            className="inline-flex items-center justify-center rounded-lg border border-border bg-surface-card/60 p-2 text-text-muted transition hover:bg-surface-hover hover:text-fuchsia-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+            className="inline-flex items-center justify-center rounded-lg border border-border bg-surface-card/60 p-2 text-text-muted transition hover:bg-surface-hover hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
             aria-label={theme === 'dark' ? t('nav.lightMode') : t('nav.darkMode')}
           >
             {theme === 'dark' ? (
@@ -109,7 +109,7 @@ export function Navbar() {
               <a
                 key={link.id}
                 href={`#${link.id}`}
-                className="rounded-lg px-3 py-3 text-sm text-text-muted hover:bg-surface-card hover:text-fuchsia-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+                className="rounded-lg px-3 py-3 text-sm text-text-muted hover:bg-surface-card hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
                 onClick={() => {
                   setOpen(false)
                   trackEvent('click_nav', { section: link.id })
