@@ -1,3 +1,4 @@
+import { delay } from '../lib/reveal'
 import { useLanguage } from '../i18n/LanguageContext'
 import { trackEvent } from '../hooks/useTrack'
 
@@ -12,20 +13,22 @@ export function Projects() {
   return (
     <section id="proyectos" className="scroll-mt-24 border-b border-border/80 bg-surface py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 className="font-display text-2xl font-semibold tracking-tight text-text-heading sm:text-3xl">
+        <h2 data-reveal className="font-display text-2xl font-semibold tracking-tight text-text-heading sm:text-3xl">
           {t('projects.title')}
         </h2>
-        <p className="mt-3 max-w-2xl text-text-muted">{t('projects.description')}</p>
+        <p data-reveal style={delay(1)} className="mt-3 max-w-2xl text-text-muted">{t('projects.description')}</p>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {data.projects.map((project) => {
+          {data.projects.map((project, index) => {
             const status = STATUS_STYLES[project.status]
             const onVisit = () => trackEvent('click_project', { project: project.name })
 
             return (
               <article
                 key={project.name}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface-card/40 transition hover:border-fuchsia-500/30 hover:shadow-lg hover:shadow-fuchsia-950/20"
+                data-reveal
+                style={delay(index)}
+                className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface-card/40 transition duration-300 hover:-translate-y-1 hover:border-fuchsia-500/30 hover:shadow-lg hover:shadow-fuchsia-950/20"
               >
                 <a
                   href={project.url}

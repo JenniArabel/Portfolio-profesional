@@ -11,10 +11,12 @@ import { Navbar } from './components/Navbar'
 import { Seo } from './components/Seo'
 import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
+import { useReveal } from './hooks/useReveal'
 import { useScrollDepth } from './hooks/useScrollDepth'
 
 function App() {
   useScrollDepth()
+  useReveal()
   const { t } = useLanguage()
 
   return (
