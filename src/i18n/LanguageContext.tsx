@@ -57,6 +57,7 @@ export type UiStrings = {
     portfolio: string
     contact: string
     viewExperience: string
+    available: string
   }
   about: { title: string; focus: string; quickSummary: string }
   skills: { title: string; description: string; softSkills: string }
@@ -70,6 +71,11 @@ export type UiStrings = {
     phone: string
     linkedin: string
     github: string
+    whatsapp: string
+    whatsappCta: string
+    whatsappMessage: string
+    availabilityTitle: string
+    availability: string
   }
   footer: { credit: string }
   downloadCv: {

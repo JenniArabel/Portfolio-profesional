@@ -87,6 +87,12 @@ html.light ::selection {
     animation-delay: var(--reveal-delay, 0ms);
   }
 
+  /* "Available" status dot */
+  .pulse-ring {
+    animation: pulse-ring 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    opacity: 0.6;
+  }
+
   /* Slow drifting glow behind the hero */
   .glow-drift {
     animation: glow-drift 16s ease-in-out infinite alternate;
@@ -105,6 +111,14 @@ html.light ::selection {
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+@keyframes pulse-ring {
+  75%,
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
   }
 }
 

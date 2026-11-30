@@ -14,6 +14,7 @@ export const ui: UiStrings = {
     portfolio: 'Professional Portfolio',
     contact: 'Contact',
     viewExperience: 'View Experience',
+    available: 'Open to new opportunities',
   },
   about: {
     title: 'Professional Profile',
@@ -48,6 +49,11 @@ export const ui: UiStrings = {
     phone: 'Phone',
     linkedin: 'LinkedIn',
     github: 'GitHub',
+    whatsapp: 'WhatsApp',
+    whatsappCta: 'Message me on WhatsApp',
+    whatsappMessage: 'Hi Jennifer, I saw your portfolio and would like to talk with you.',
+    availabilityTitle: 'Open to new opportunities',
+    availability: 'On-site or hybrid in the Maule Region (Chile), hybrid in Santiago, or fully remote.',
   },
   footer: {
     credit: '© {year} {name}. Built with React and Tailwind CSS.',

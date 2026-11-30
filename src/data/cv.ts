@@ -7,4 +7,5 @@ export const profile = {
   phone: '+56 9 3025 4223',
   linkedin: 'https://www.linkedin.com/in/jenniferarabel',
   github: 'https://github.com/JenniArabel',
+  whatsapp: '56930254223',
 } as const

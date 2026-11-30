@@ -36,7 +36,20 @@ export function Hero() {
           <span className="text-text-subtle"> · </span>
           <span className="text-text-body">{profile.headline}</span>
         </p>
-        <p style={delay(3, 120)} className="hero-enter mt-2 text-sm text-text-subtle">{profile.location}</p>
+        <div style={delay(3, 120)} className="hero-enter mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <p className="text-sm text-text-subtle">{profile.location}</p>
+          <a
+            href="#contacto"
+            onClick={() => trackEvent('click_cta', { cta: 'disponible' })}
+            className="inline-flex items-center gap-2 rounded-full bg-ok/10 px-3 py-1 text-xs font-medium text-ok ring-1 ring-inset ring-ok/30 transition hover:bg-ok/15"
+          >
+            <span className="relative flex size-2" aria-hidden>
+              <span className="pulse-ring absolute inline-flex size-full rounded-full bg-ok" />
+              <span className="relative inline-flex size-2 rounded-full bg-ok" />
+            </span>
+            {t('hero.available')}
+          </a>
+        </div>
 
         <div style={delay(4, 120)} className="hero-enter mt-10 flex flex-wrap gap-3">
           <a
