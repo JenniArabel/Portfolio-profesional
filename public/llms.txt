@@ -23,6 +23,7 @@
 ## Projects
 - **PM7 Group** — https://pm7group.net (en producción). Sitio corporativo de automatización industrial: React 19, TypeScript, Tailwind CSS v4, Laravel (API de contacto con reCAPTCHA v3), SEO técnico y analítica.
 - **Moritt Hermanos** — https://moritthermanos.com (en producción). Sitio corporativo de construcción y soluciones industriales: React 19, TypeScript, Tailwind CSS v4, Laravel, pruebas con Vitest y Playwright.
+- **Payway** — https://www.payway.com.ar/vende-con-payway/ (en producción). Sitio de una plataforma de pagos de Argentina, cliente bancario de Moby Digital: rebranding completo del sitio, mantenimiento de New Pay y Banelco, formularios y landings con Drupal, Salesforce, GTM y GA4.
 - **MobyLearn** — https://learn.mobydigital.com (en producción, acceso con cuenta). Plataforma de aprendizaje interna de Moby Digital sobre Moodle; participé en la configuración, el diseño y la autenticación (OAuth 2) desde el inicio del desarrollo.
 
 ## Skills

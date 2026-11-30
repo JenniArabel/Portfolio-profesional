@@ -113,7 +113,7 @@ export const data: TranslationData = {
       highlights: [
         'Microfrontend applications with React, Angular and Single-SPA, with responsive interfaces (TypeScript, Tailwind CSS, Bootstrap, Angular Material) and REST API integration.',
         'Maintenance of the company website (mobydigital.com).',
-        'Banking-sector client, Payway website (payway.com.ar): forms, corporate landing pages and FAQs with HTML, CSS, JavaScript and Drupal, forms integrated with Salesforce, tracking with GTM and GA4, and SEO and GEO optimization.',
+        'Banking-sector client: full rebranding of the Payway website (payway.com.ar) and maintenance of New Pay and Banelco. Forms, landing pages and FAQs with HTML, CSS, JavaScript and Drupal, integrated with Salesforce, with GTM and GA4 tracking and SEO and GEO optimization.',
         'Customer service chatbot with n8n (Feb 2026): automated email, WhatsApp and call flows connected to the customer database.',
         'Scrum teamwork with Clean Code, SOLID, Git, GitFlow and Bitbucket.',
       ],
@@ -162,6 +162,21 @@ export const data: TranslationData = {
       highlights: [
         'One page per solution, with animations and SEO.',
         'Unit tests (Vitest) and end-to-end tests (Playwright).',
+      ],
+    },
+    {
+      name: 'Payway',
+      url: 'https://www.payway.com.ar/vende-con-payway/',
+      image: '/projects/payway.png',
+      imageAlt: 'Payway "Sell with Payway" landing page with a form to request a payment terminal',
+      status: 'production',
+      kind: 'Corporate website · banking sector',
+      description: 'Website of Payway, an Argentine payments platform, which I worked on at Moby Digital for a banking-sector client.',
+      stack: ['Drupal', 'HTML', 'CSS', 'JavaScript', 'Salesforce', 'GTM / GA4'],
+      highlights: [
+        'Took part in the full rebranding of the Payway website.',
+        'Maintenance of the New Pay and Banelco websites.',
+        'Forms and landing pages connected to Salesforce, with GTM and GA4 tracking and SEO and GEO optimization.',
       ],
     },
     {

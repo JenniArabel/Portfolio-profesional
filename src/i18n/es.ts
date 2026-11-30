@@ -113,7 +113,7 @@ export const data: TranslationData = {
       highlights: [
         'Aplicaciones con arquitectura de microfrontends en React, Angular y Single-SPA, con interfaces responsivas (TypeScript, Tailwind CSS, Bootstrap, Angular Material) e integración de APIs REST.',
         'Mantenimiento del sitio corporativo de la empresa (mobydigital.com).',
-        'Cliente del sector bancario, sitio de Payway (payway.com.ar): formularios, landings corporativas y FAQs con HTML, CSS, JavaScript y Drupal, formularios integrados con Salesforce, medición con GTM y GA4, y optimización SEO y GEO.',
+        'Cliente del sector bancario: rebranding completo del sitio de Payway (payway.com.ar) y mantenimiento de New Pay y Banelco. Formularios, landings y FAQs con HTML, CSS, JavaScript y Drupal, integrados con Salesforce, con medición en GTM y GA4 y optimización SEO y GEO.',
         'Chatbot de atención al cliente con n8n (feb. 2026): flujos automáticos por email, WhatsApp y llamadas, conectados a la base de clientes.',
         'Trabajo en equipo bajo Scrum con Clean Code, SOLID, Git, GitFlow y Bitbucket.',
       ],
@@ -162,6 +162,21 @@ export const data: TranslationData = {
       highlights: [
         'Una página por solución, con animaciones y SEO.',
         'Tests unitarios (Vitest) y end-to-end (Playwright).',
+      ],
+    },
+    {
+      name: 'Payway',
+      url: 'https://www.payway.com.ar/vende-con-payway/',
+      image: '/projects/payway.png',
+      imageAlt: 'Landing "Vendé con Payway" con un formulario para pedir una terminal de pago',
+      status: 'production',
+      kind: 'Sitio corporativo · sector bancario',
+      description: 'Sitio de Payway, plataforma de pagos de Argentina, en el que trabajé desde Moby Digital para un cliente del sector bancario.',
+      stack: ['Drupal', 'HTML', 'CSS', 'JavaScript', 'Salesforce', 'GTM / GA4'],
+      highlights: [
+        'Participación en el rebranding completo del sitio de Payway.',
+        'Mantenimiento de los sitios de New Pay y Banelco.',
+        'Formularios y landings conectados a Salesforce, con medición en GTM y GA4 y optimización SEO y GEO.',
       ],
     },
     {
