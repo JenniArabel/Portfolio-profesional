@@ -15,7 +15,7 @@ export function buildPersonSchema(data: TranslationData) {
     jobTitle: profile.title,
     description: data.summary.join(' '),
     url: siteUrl,
-    image: `${siteUrl}/og-image.png`,
+    image: `${siteUrl}/profile/jennifer-arabel.webp`,
     email: profile.email,
     telephone: profile.phone.replace(/\s/g, ''),
     sameAs: [profile.linkedin, profile.github],
