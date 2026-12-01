@@ -26,6 +26,7 @@ export type TranslationData = {
   projects: {
     name: string
     url: string
+    repo?: string
     image: string
     imageAlt: string
     status: 'production' | 'soon'
@@ -62,7 +63,7 @@ export type UiStrings = {
   about: { title: string; focus: string; quickSummary: string }
   skills: { title: string; description: string; softSkills: string }
   experience: { title: string; description: string }
-  projects: { title: string; description: string; production: string; soon: string; visit: string }
+  projects: { title: string; description: string; production: string; soon: string; visit: string; code: string }
   education: { title: string; description: string; certifications: string }
   contact: {
     title: string

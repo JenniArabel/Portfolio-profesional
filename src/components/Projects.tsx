@@ -83,12 +83,13 @@ export function Projects() {
                     ))}
                   </ul>
 
+                  <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-2 pt-5">
                   <a
                     href={project.url}
                     target="_blank"
                     rel="noreferrer noopener"
                     onClick={onVisit}
-                    className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-accent transition hover:text-accent-strong focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent transition hover:text-accent-strong focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
                   >
                     {t('projects.visit')}
                     <span className="sr-only"> — {project.name}</span>
@@ -96,6 +97,22 @@ export function Projects() {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M7 17 17 7m0 0H8m9 0v9" />
                     </svg>
                   </a>
+                  {project.repo && (
+                    <a
+                      href={project.repo}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      onClick={() => trackEvent('click_project_code', { project: project.name })}
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-text-muted transition hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-500"
+                    >
+                      <svg className="size-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+                      </svg>
+                      {t('projects.code')}
+                      <span className="sr-only"> — {project.name}</span>
+                    </a>
+                  )}
+                  </div>
                 </div>
               </article>
             )

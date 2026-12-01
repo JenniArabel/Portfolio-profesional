@@ -36,6 +36,7 @@ export const ui: UiStrings = {
     production: 'En producción',
     soon: 'Próximamente',
     visit: 'Visitar sitio',
+    code: 'Ver código',
   },
   education: {
     title: 'Educación',
@@ -144,7 +145,8 @@ export const data: TranslationData = {
   projects: [
     {
       name: 'PM7 Group',
-      url: 'https://pm7group.net',
+      url: 'https://pm7.vercel.app',
+      repo: 'https://github.com/JenniArabel/pm7-group-web',
       image: '/projects/pm7.webp',
       imageAlt: 'Página de inicio del sitio de PM7 Group con una planta industrial de pesaje',
       status: 'production',
@@ -158,7 +160,8 @@ export const data: TranslationData = {
     },
     {
       name: 'Moritt Hermanos',
-      url: 'https://moritthermanos.com',
+      url: 'https://moritt.vercel.app',
+      repo: 'https://github.com/JenniArabel/moritt-hermanos-web',
       image: '/projects/moritt.webp',
       imageAlt: 'Página de inicio del sitio de Moritt Hermanos con una obra de construcción industrial',
       status: 'production',
