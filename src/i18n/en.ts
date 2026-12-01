@@ -145,7 +145,7 @@ export const data: TranslationData = {
   projects: [
     {
       name: 'PM7 Group',
-      url: 'https://pm7group.net',
+      url: 'https://vercel.com/jennifer-arabels-projects/pm7',
       repo: 'https://github.com/JenniArabel/pm7-group-web',
       image: '/projects/pm7.webp',
       imageAlt: 'PM7 Group website home page showing an industrial weighing plant',
