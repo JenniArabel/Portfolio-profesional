@@ -15,7 +15,7 @@ const ui: UiStrings = {
   about: { title: 'Perfil profesional', focus: 'Enfoque y valores', quickSummary: 'Resumen rápido' },
   skills: { title: 'Skills técnicas', description: 'Descripción', softSkills: 'Soft skills' },
   experience: { title: 'Experiencia', description: 'Descripción' },
-  projects: { title: 'Proyectos', description: 'Descripción', production: 'En producción', soon: 'Próximamente', visit: 'Visitar sitio' },
+  projects: { title: 'Proyectos', description: 'Descripción', production: 'En producción', soon: 'Próximamente', visit: 'Visitar sitio', code: 'Ver código' },
   education: { title: 'Educación', description: 'Descripción', certifications: 'Certificaciones' },
   contact: {
     title: 'Contacto',

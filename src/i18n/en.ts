@@ -36,6 +36,7 @@ export const ui: UiStrings = {
     production: 'Live',
     soon: 'Coming soon',
     visit: 'Visit site',
+    code: 'View code',
   },
   education: {
     title: 'Education',
@@ -145,6 +146,7 @@ export const data: TranslationData = {
     {
       name: 'PM7 Group',
       url: 'https://pm7group.net',
+      repo: 'https://github.com/JenniArabel/pm7-group-web',
       image: '/projects/pm7.webp',
       imageAlt: 'PM7 Group website home page showing an industrial weighing plant',
       status: 'production',
@@ -159,6 +161,7 @@ export const data: TranslationData = {
     {
       name: 'Moritt Hermanos',
       url: 'https://moritthermanos.com',
+      repo: 'https://github.com/JenniArabel/moritt-hermanos-web',
       image: '/projects/moritt.webp',
       imageAlt: 'Moritt Hermanos website home page showing an industrial construction site',
       status: 'production',
