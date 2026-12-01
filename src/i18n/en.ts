@@ -160,7 +160,7 @@ export const data: TranslationData = {
     },
     {
       name: 'Moritt Hermanos',
-      url: 'https://moritthermanos.com',
+      url: 'https://moritt.vercel.app',
       repo: 'https://github.com/JenniArabel/moritt-hermanos-web',
       image: '/projects/moritt.webp',
       imageAlt: 'Moritt Hermanos website home page showing an industrial construction site',
