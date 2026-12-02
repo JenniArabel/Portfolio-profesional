@@ -174,6 +174,20 @@ export const data: TranslationData = {
       ],
     },
     {
+      name: 'Amigo Secreto',
+      url: 'https://amigo-secreto-deseos.vercel.app',
+      image: '/projects/amigo-secreto.webp',
+      imageAlt: 'Amigo Secreto wish list form with Christmas lights and buttons to share via WhatsApp or as an image',
+      status: 'production',
+      kind: 'Web app · personal project',
+      description: 'Free app to create a Secret Santa wish list and share it via WhatsApp, as a PNG image or as text, with no sign-up.',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Canvas API', 'Vercel'],
+      highlights: [
+        'Mobile-first design with no build step or database: drafts are saved in the browser.',
+        'SEO and GEO: Open Graph, JSON-LD (WebApplication, HowTo, FAQPage), sitemap and llms.txt.',
+      ],
+    },
+    {
       name: 'Payway',
       url: 'https://www.payway.com.ar/vende-con-payway/',
       image: '/projects/payway.png',
