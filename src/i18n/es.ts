@@ -174,6 +174,20 @@ export const data: TranslationData = {
       ],
     },
     {
+      name: 'Amigo Secreto',
+      url: 'https://amigo-secreto-deseos.vercel.app',
+      image: '/projects/amigo-secreto.webp',
+      imageAlt: 'Formulario de la lista de deseos de Amigo Secreto con luces navideñas y botones para compartir por WhatsApp o como imagen',
+      status: 'production',
+      kind: 'App web · proyecto personal',
+      description: 'App gratuita para crear la lista de deseos del amigo secreto y compartirla por WhatsApp, como imagen PNG o como texto, sin registro.',
+      stack: ['HTML', 'CSS', 'JavaScript', 'Canvas API', 'Vercel'],
+      highlights: [
+        'Diseño mobile first, sin build ni base de datos: el borrador se guarda en el navegador.',
+        'SEO y GEO: Open Graph, JSON-LD (WebApplication, HowTo, FAQPage), sitemap y llms.txt.',
+      ],
+    },
+    {
       name: 'Payway',
       url: 'https://www.payway.com.ar/vende-con-payway/',
       image: '/projects/payway.png',
